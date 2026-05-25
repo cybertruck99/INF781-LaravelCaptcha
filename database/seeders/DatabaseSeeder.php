@@ -10,8 +10,8 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        User::firstOrCreate(
-            ['email' => 'admin@example.com'],
+        User::updateOrCreate(
+            ['email' => 'usuario@example.com'],
             [
                 'name' => 'Usuario Demo',
                 'password' => Hash::make('password123'),
