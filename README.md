@@ -125,7 +125,7 @@ Guardar capturas en `public/screenshots/` o pegarlas en el informe:
 ![Contact reCAPTCHA](public/screenshots/img5.png)
 ![Contact reCAPTCHA](public/screenshots/img6.png)
 6. Terminal con `php artisan test --filter=CaptchaProtectionTest` en verde.
-7. `php artisan route:list` mostrando `/register`, `/login`, `/contact` y `/captcha/default`.
+![test funcional](public/screenshots/img7.png)
 
 ## Análisis crítico
 
